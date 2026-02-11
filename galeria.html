@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Metadatos -->
+    <meta charset="UTF-8">
+    <meta name="author" content="Team Fenix">
+    <meta name="description" content="Academia de Artes Marciales">
+    <meta name="keywords"
+        content="artes marciales, martial arts, taekwondo, kickboxing, mma, jiujitsu, gimnasio, defensa personal, entrenamiento funcional">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Titulo-->
+    <title>Team Fenix</title>
+
+    <!--Favicon-->
+    <link rel="shortcut icon" href="img/logos/LOGO TF-1rojo.png" type="image/x-icon">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/menu.css?v=1.1">
+    <link rel="stylesheet" href="css/styles.css?v=1.1">
+    <link rel="stylesheet" href="css/disciplinas.css?v=1.1">
+    <link rel="stylesheet" href="css/responsive.css?v=1.1">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Permanent+Marker&family=Protest+Revolution&family=Quicksand:wght@300..700&family=Rubik+Dirt&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZSPBRNVSC"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+
+    gtag('config', 'G-5ZSPBRNVSC');
+</script>
+
+<body>
+    <!-- Menu -->
+    <nav class="navbar">
+        <div class="logo"></div>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#disciplinas">Disciplinas</a></li>
+            <li><a href="index.html#horarios">Horarios</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="index.php" class="btn-portal">Portal Alumno</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="gallery-page">
+        <div class="gallery-header">
+            <h1>GALERÍA <span>DINÁMICA</span></h1>
+            <div class="gallery-filters">
+                <button class="filter-btn active">TODOS</button>
+                <button class="filter-btn">CLASES</button>
+                <button class="filter-btn">EVENTOS ESPECIALES</button>
+            </div>
+        </div>
+
+        <div class="gallery-group">
+            <div class="main-viewer">
+                <div class="viewer-text">
+                    <h2 class="photo-title">A traves de los años</h2>
+                    <p class="photo-desc">Desde el 2011 compartiendo este estilo de vida.</p>
+                </div>
+                <div class="viewer-image">
+                    <img src="img/grupos/2011.jpg" class="current-img" alt="Foto principal">
+                </div>
+            </div>
+
+            <div class="carousel-container">
+                <button class="nav-arrow prev" onclick="moveScroll(this, -1)">❮</button>
+                <div class="thumbnails-container">
+                    <img src="img/grupos/2011.jpg" class="thumb active"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2012.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2013.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2014.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2015.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2016.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2017.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2018.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/201906.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/201907.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2021.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/2022.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/202306.jpeg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/202312.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/202407.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/202412.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                    <img src="img/grupos/202507.jpg" class="thumb"
+                        onclick="changeImage(this, 'A traves de los años', 'Desde el 2011 compartiendo este estilo de vida.')">
+                </div>
+                <button class="nav-arrow next" onclick="moveScroll(this, 1)">❯</button>
+            </div>
+        </div>
+
+        <div class="gallery-group">
+            <div class="main-viewer">
+                <div class="viewer-text">
+                    <h2 class="photo-title">TAEKWONDO</h2>
+                    <p class="photo-desc">Algunas imagenes de los examenes.</p>
+                </div>
+                <div class="viewer-image">
+                    <img src="img/examenes10.jpg" class="current-img" alt="Foto principal">
+                </div>
+            </div>
+
+            <div class="carousel-container">
+                <button class="nav-arrow prev" onclick="moveScroll(this, -1)">❮</button>
+                <div class="thumbnails-container">
+                    <img src="img/examenes10.jpg" class="thumb active"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes.jpg" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes1.jpg" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes2.jpg" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes3.jpg" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes4.JPG" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes5.JPG" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes6.JPG" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <!-- <img src="img/examenes7.jpg" class="thumb" onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')"> -->
+                    <!-- <img src="img/examenes8.jpg" class="thumb" onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')"> -->
+                    <!-- <img src="img/examenes9.jpg" class="thumb" onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                    <img src="img/examenes11.jpg" class="thumb" onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')"> -->
+                    <img src="img/examenes12.jpg" class="thumb"
+                        onclick="changeImage(this, 'TAEKWONDO', 'Algunas imagenes de los examenes.')">
+                </div>
+                <button class="nav-arrow next" onclick="moveScroll(this, 1)">❯</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2 class="footer-logo">TEAM FENIX <span>ALMAFUERTE</span></h2>
+                <p>Formamos guerreros en cuerpo y espíritu. Nuestra misión es el desarrollo integral a través de la
+                    disciplina, el respeto y la superación personal constante.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/teamfenixalmafuerte/" target="_blank" class="social-icon"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/teamfenixalmafuerte" target="_blank" class="social-icon"><i class="bi bi-facebook"></i></a> 
+                <a href="https://www.tiktok.com/@team.fenix.almafuerte" target="_blank" class="social-icon"><i class="bi bi-tiktok"></i></a> 
+                <a href="mailto:contacto@teamfenixalmafuerte.com.ar?subject=Quiero%20informacion,%20gracias." class="social-icon"><i target="_blank" class="bi bi-envelope"></i></a> 
+            </div>
+            </div>
+
+            <div class="footer-contact">
+                <h3>CONTACTO</h3>
+                <ul>
+                    <li>Club Almafuerte</li>
+                    <li>Gorriti 1011, esquina Olazabal</li>
+                    <li>Lomas de Zamora, CABA</li>
+                    <li><a href="https://wa.me/+541135884154" class="whatsapp-float" target="_blank">+54 11 3588-4154
+                    </li>
+                    <li></li>
+                </ul>
+            </div>
+
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Team Fenix Almafuerte. Todos los derechos reservados.</p>
+            <a href="https://www.instagram.com/nexusialabs/">Desarrollado por Nexus IA Labs</a>
+        </div>
+    </footer>
+
+    <!--JavaScript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+
+    <script src="js/menu.js"></script>
+    <script src="js/disciplinas.js"></script>
+
+    <script src="https://code.jquery.com/jquery-latest.js"></script>
+
+    <script>function loadScript(a) { var b = document.getElementsByTagName("head")[0], c = document.createElement("script"); c.type = "text/javascript", c.src = "https://tracker.metricool.com/resources/be.js", c.onreadystatechange = a, c.onload = a, b.appendChild(c) } loadScript(function () { beTracker.t({ hash: "6fb459e0b886e4b81be8a3817da1640c" }) });</script>
+
+</body>
+
+</html>

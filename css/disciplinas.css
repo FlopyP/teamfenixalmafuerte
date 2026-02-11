@@ -1,0 +1,131 @@
+.gallery-page {
+    background-color: #050505;
+    padding: 120px 50px 50px;
+    min-height: 100vh;
+}
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.gallery-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    color: white;
+}
+
+.gallery-header h1 span { color: var(--primary-red); }
+
+/* Filtros */
+.gallery-filters {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid #333;
+    color: #888;
+    padding: 8px 20px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    border-color: var(--primary-red);
+    color: white;
+    background: var(--primary-red);
+}
+
+/* Visualizador Principal */
+.main-viewer {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Texto a la izquierda, imagen a la derecha */
+    gap: 40px;
+    background: #111;
+    padding: 40px;
+    border-radius: 8px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.viewer-text h2 {
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.viewer-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Contenedor del Carrusel */
+.carousel-container {
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    margin: 20px auto 50px;
+    gap: 10px;
+}
+
+/* Flechas */
+.nav-arrow {
+    background: #111;
+    border: 1px solid var(--primary-red);
+    color: white;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 4px;
+}
+
+.nav-arrow:hover {
+    background: var(--primary-red);
+}
+
+
+.thumbnails-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+}
+
+/* Ocultar barra de scroll pero mantener funcionalidad */
+.thumbnails-container::-webkit-scrollbar {
+    display: none;
+}
+.thumbnails-container {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.thumb {
+    min-width: 120px; /* Evita que se encojan */
+    height: 80px;
+    object-fit: cover;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+.thumb.active {
+    opacity: 1;
+    border: 2px solid #d32f2f; /* Tu rojo de marca */
+}
+
+
+.thumb.active, .thumb:hover {
+    opacity: 1;
+    border-color: var(--primary-red);
+    transform: translateY(-5px);
+}
